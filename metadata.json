@@ -1,0 +1,6 @@
+{
+  "name": "院长业绩辅助工作台",
+  "description": "专为销售人员设计的智能CRM辅助系统，支持团队跟进、智能分析与定制化话术辅助。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
